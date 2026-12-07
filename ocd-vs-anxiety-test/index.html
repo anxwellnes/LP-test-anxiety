@@ -275,6 +275,164 @@
       .steps-row, .tc-benefits, .compare-grid { grid-template-columns: 1fr; }
     }
   
+
+    .rb-text p{margin-bottom:9px}.rb-text p:last-child{margin-bottom:0}
+    .rb-note{font-size:.74rem;color:var(--muted-lt);margin-top:8px;line-height:1.5}
+    .viz svg{width:100%;height:auto;display:block;margin-top:6px}
+    .bridge-card{background:var(--purple-soft);border:1px solid var(--purple-bdr);border-radius:var(--r-lg);padding:20px 22px}
+    .bridge-card .rb-label{color:var(--purple)}
+    .tc-sub{font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.4);margin:2px 0 8px;position:relative;z-index:1}
+    .tl{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:20px;position:relative;z-index:1}
+    .tl-s{padding:12px;border-radius:var(--r);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}
+    .tl-n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#C4B5FD;color:#1e1b4b;font-size:.72rem;font-weight:900;margin-bottom:6px}
+    .tl-s strong{display:block;font-size:.8rem;color:#fff;font-weight:800;margin-bottom:3px}
+    .tl-s span{font-size:.74rem;color:rgba(255,255,255,.55);line-height:1.4}
+    .tc-aff{margin-top:10px;font-size:.72rem;color:rgba(255,255,255,.35);position:relative;z-index:1}
+    .cta-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:var(--purple);border-radius:var(--r-lg);padding:18px 22px}
+    .cta-bar strong{font-family:'Nunito',sans-serif;font-size:1rem;font-weight:900;color:#fff;display:block}
+    .cta-bar span{font-size:.82rem;color:rgba(255,255,255,.75)}
+    @media (max-width:640px){.tl{grid-template-columns:1fr 1fr}}
+    @media (max-width:420px){.tl{grid-template-columns:1fr}}
+
+
+    .result-body{overflow:visible;padding:16px;gap:16px;background:var(--bg)}
+    .rpt-nav{position:sticky;top:58px;z-index:40;display:flex;gap:8px;flex-wrap:wrap;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border:1px solid var(--border);border-radius:var(--r-lg);padding:10px 12px;box-shadow:var(--shadow-sm)}
+    .rpt-nav a{font-size:.76rem;font-weight:800;color:var(--muted);padding:5px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--border);transition:all .15s}
+    .rpt-nav a:hover{color:var(--purple);border-color:var(--purple)}
+    .rs{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:22px;box-shadow:var(--shadow-sm);scroll-margin-top:120px}
+    .rs-h{display:flex;align-items:center;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--border)}
+    .rs-n{font-family:'Nunito',sans-serif;font-weight:900;font-size:.8rem;color:#fff;background:var(--purple);border-radius:8px;padding:4px 9px;letter-spacing:.04em}
+    .rs-h h2{font-family:'Nunito',sans-serif;font-size:1.15rem;font-weight:900;letter-spacing:-.01em}
+    .rs-lead{font-family:'Nunito',sans-serif;font-size:1.08rem;font-weight:800;line-height:1.35;margin-bottom:10px}
+    .rs p{font-size:.9rem;color:var(--muted);line-height:1.7;margin-bottom:9px}
+    .rs h3.sub{font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--purple);margin:16px 0 8px}
+    .kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+    .kpi{border:1px solid var(--border);border-radius:var(--r);padding:12px 14px;background:var(--bg)}
+    .kpi.ocd{background:var(--purple-soft);border-color:var(--purple-bdr)}
+    .kpi.anx{background:var(--blue-soft);border-color:var(--blue-bdr)}
+    .kpi.hl{background:#1e1b4b;border-color:#1e1b4b}
+    .kpi-l{font-size:.64rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+    .kpi-v{font-family:'Nunito',sans-serif;font-size:1.05rem;font-weight:900;line-height:1.25}
+    .kpi.ocd .kpi-v{color:var(--purple)}.kpi.anx .kpi-v{color:var(--blue)}
+    .kpi.hl .kpi-l{color:rgba(255,255,255,.5)}.kpi.hl .kpi-v{color:#fff}
+    .kpi-s{font-size:.74rem;color:var(--muted);font-weight:700;margin-top:2px}
+    .takeaway{display:flex;gap:12px;align-items:flex-start;background:var(--amber-soft);border:1px solid #FDE68A;border-radius:var(--r);padding:12px 14px;margin-top:6px}
+    .takeaway b{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);white-space:nowrap;padding-top:2px}
+    .takeaway span{font-size:.88rem;font-weight:700;color:#78350F;line-height:1.5}
+    .zones{width:100%;border-collapse:collapse;margin-top:12px;font-size:.82rem}
+    .zones td{padding:8px 10px;border-top:1px solid var(--border);color:var(--muted);vertical-align:top}
+    .zones td:first-child{font-weight:800;color:var(--text);white-space:nowrap}
+    .zones td:nth-child(2){white-space:nowrap;font-weight:700}
+    .chk{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .chk li{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:var(--muted);line-height:1.5;background:var(--bg);border:1px solid var(--border);border-radius:var(--r);padding:10px 12px}
+    .ic{flex-shrink:0;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:.7rem;font-weight:900;color:#fff;margin-top:1px;background:var(--purple)}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .two>div{border-radius:var(--r-lg);padding:14px 16px;border:1px solid}
+    .two .good{background:var(--green-soft);border-color:#BBF7D0}.two .bad{background:var(--red-soft);border-color:#FECACA}
+    .two h4{font-size:.76rem;font-weight:900;text-transform:uppercase;letter-spacing:.07em;margin-bottom:10px}
+    .two .good h4{color:var(--green)}.two .bad h4{color:var(--red)}
+    .two ul{list-style:none;display:grid;gap:9px}
+    .two li{display:flex;gap:9px;font-size:.84rem;color:#334155;line-height:1.5}
+    .two .good .ic{background:var(--green)}.two .bad .ic{background:var(--red)}
+    .vt{display:flex;gap:14px;position:relative;padding-bottom:16px}
+    .vt:not(:last-child)::before{content:'';position:absolute;left:15px;top:34px;bottom:2px;width:2px;background:var(--purple-bdr)}
+    .vt-n{flex-shrink:0;width:32px;height:32px;border-radius:50%;background:var(--purple);color:#fff;font-weight:900;display:grid;place-items:center;font-size:.85rem}
+    .vt strong{display:block;font-size:.92rem;font-weight:800;margin-bottom:2px}
+    .vt p{margin:0!important;font-size:.86rem!important}
+    .cmp-w{overflow-x:auto;margin-top:6px}
+    .cmp{width:100%;border-collapse:collapse;font-size:.84rem;min-width:480px}
+    .cmp th,.cmp td{padding:10px 12px;border:1px solid var(--border);text-align:left;vertical-align:top}
+    .cmp th{background:var(--bg);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+    .cmp th.best{background:var(--purple);color:#fff}
+    .cmp td:first-child{font-weight:800;color:var(--text)}
+    .cmp td.best{background:var(--purple-soft);color:var(--purple-dark);font-weight:700}
+    .cmp td{color:var(--muted)}
+    .pts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+    .pt{background:var(--purple-soft);border:1px solid var(--purple-bdr);border-radius:var(--r);padding:12px 14px}
+    .pt strong{display:block;font-size:.84rem;color:var(--purple-dark);margin-bottom:3px}.pt span{font-size:.8rem;color:var(--muted);line-height:1.45}
+    @media(max-width:700px){.kpi-grid,.chk,.two,.pts{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.kpi-grid,.chk,.two,.pts{grid-template-columns:1fr}.rs{padding:18px 16px}.rpt-nav{top:58px}}
+
+    /* RESULT REPORT */
+    .rp-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:300;pointer-events:none}
+    .rp-progress i{display:block;height:100%;width:0;background:#C4B5FD;transition:width .1s}
+    .rp{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);box-shadow:var(--shadow-lg);overflow:hidden}
+    .rp-hero{background:linear-gradient(160deg,#1e1b4b 0%,var(--purple-dark) 60%,var(--purple) 100%);padding:clamp(32px,6vw,56px) clamp(18px,5vw,48px) 30px;text-align:center}
+    .rp-eyebrow{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#C4B5FD;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:5px 14px;border-radius:999px;margin-bottom:16px}
+    .rp-hero h1{font-family:'Nunito',sans-serif;font-size:clamp(1.7rem,4.4vw,2.6rem);font-weight:900;line-height:1.15;letter-spacing:-.02em;color:#fff;max-width:680px;margin:0 auto 12px}
+    .rp-sub{color:rgba(255,255,255,.65);font-size:.95rem;max-width:520px;margin:0 auto 26px}
+    .rp-dials{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px;margin:0 auto}
+    .rp-dial{background:#fff;border-radius:var(--r-lg);padding:14px 10px 16px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
+    .rp-dial svg{width:112px;height:112px;display:block;margin:0 auto 6px}
+    .rp-dial b{display:block;font-family:'Nunito',sans-serif;font-size:.86rem;font-weight:900}
+    .rp-dial span{font-size:.76rem;font-weight:700;color:var(--muted)}
+    .dial-arc{transition:stroke-dashoffset 1.1s cubic-bezier(.4,0,.2,1)}
+    .rp-toc{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:14px clamp(18px,5vw,48px);background:var(--bg);border-bottom:1px solid var(--border)}
+    .rp-toc span{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted-lt);margin-right:4px}
+    .rp-toc a{font-size:.78rem;font-weight:800;color:var(--purple);background:#fff;border:1px solid var(--purple-bdr);padding:5px 12px;border-radius:999px}
+    .rp-toc a:hover{background:var(--purple-soft)}
+    .rp-sec{padding:clamp(26px,5vw,44px) clamp(18px,5vw,48px);border-bottom:1px solid var(--border);scroll-margin-top:70px}
+    .rp-sec>*{max-width:720px;margin-left:auto;margin-right:auto}
+    .rp-k{font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--purple);margin-bottom:8px}
+    .rp-k.light{color:#C4B5FD}
+    .rp-sec h2,.rp-sol h2{font-family:'Nunito',sans-serif;font-size:clamp(1.35rem,3vw,1.85rem);font-weight:900;line-height:1.2;letter-spacing:-.02em;margin-bottom:16px}
+    .rp-sec p,.rp-sol p{font-size:1rem;line-height:1.8;color:#334155;margin-bottom:14px}
+    .rp-h3{font-family:'Nunito',sans-serif;font-size:1.05rem;font-weight:900;margin:26px 0 12px}
+    .rp-h3.light{color:#fff}
+    .rp-quote{border-left:4px solid var(--purple);background:var(--purple-soft);border-radius:0 var(--r) var(--r) 0;padding:16px 20px;font-family:'Nunito',sans-serif;font-size:1.12rem;font-weight:800;line-height:1.45;color:var(--purple-dark);margin-top:18px!important}
+    .rp-story{background:linear-gradient(135deg,#FFFBEB,#FEF3C7);border:1px solid #FDE68A;border-radius:var(--r-lg);padding:22px 24px}
+    .rp-story .rp-sl{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);margin-bottom:8px}
+    .rp-story p{font-size:1.02rem;font-style:italic;color:#78350F;margin:0}
+    .rp-layers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .rp-layers>div{background:var(--bg);border:1px solid var(--border);border-radius:var(--r-lg);padding:16px}
+    .rp-layers .e{font-size:1.4rem;margin-bottom:6px}.rp-layers b{display:block;font-family:'Nunito',sans-serif;font-weight:900;margin-bottom:4px}
+    .rp-layers span{font-size:.84rem;color:var(--muted);line-height:1.55}
+    .rp-checks{list-style:none;display:grid;gap:8px}
+    .rp-checks label{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border:1.5px solid var(--border);border-radius:var(--r);padding:12px 14px;cursor:pointer;font-size:.92rem;color:#334155;line-height:1.5;transition:all .15s}
+    .rp-checks label:hover{border-color:var(--purple)}
+    .rp-checks input{accent-color:var(--purple);width:18px;height:18px;margin-top:2px;flex-shrink:0}
+    .rp-checks label.on{background:var(--purple-soft);border-color:var(--purple)}
+    .rp-count{font-size:.85rem;font-weight:800;color:var(--purple);margin-top:10px}
+    .mf{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--border);border-radius:var(--r-lg);overflow:hidden;margin-bottom:12px}
+    .mf>div{padding:16px 18px;font-size:.92rem;line-height:1.6}
+    .mf .m{background:var(--red-soft);color:#7F1D1D}.mf .f{background:var(--green-soft);color:#14532D}
+    .mf b{display:block;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+    .rp-ladder{display:grid;gap:10px}
+    .rung{display:flex;gap:14px;border:1.5px solid var(--border);border-radius:var(--r-lg);padding:14px 16px;background:#fff}
+    .rung .n{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--bg);color:var(--muted);font-weight:900;display:grid;place-items:center}
+    .rung strong{display:block;font-size:.95rem;margin-bottom:2px}.rung span{font-size:.86rem;color:var(--muted);line-height:1.55}
+    .rung.best{border-color:var(--purple);background:var(--purple-soft)}
+    .rung.best .n{background:var(--purple);color:#fff}
+    .rung em{display:inline-block;font-style:normal;font-size:.64rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--purple);color:#fff;border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:middle}
+    .rp-sec .two,.rp-sec .chk{max-width:720px}
+    .rp-sol{background:linear-gradient(170deg,#1e1b4b 0%,#2e1065 100%);padding:clamp(32px,6vw,56px) clamp(18px,5vw,48px);scroll-margin-top:70px}
+    .rp-sol>*{max-width:720px;margin-left:auto;margin-right:auto}
+    .rp-sol h2{color:#fff}.rp-sol p{color:rgba(255,255,255,.75)}.rp-sol p.lead{font-size:1.1rem;color:#fff}
+    .rp-badges{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px auto}
+    .rp-badges div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:14px}
+    .rp-badges b{display:block;color:#fff;font-size:.88rem;margin-bottom:3px}.rp-badges span{font-size:.78rem;color:rgba(255,255,255,.6);line-height:1.45}
+    .rp-sol .pt{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12)}.rp-sol .pt strong{color:#fff}.rp-sol .pt span{color:rgba(255,255,255,.6)}
+    .rp-cta{text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r-xl);padding:26px 20px;margin:26px auto}
+    .rp-cta-t{font-family:'Nunito',sans-serif;font-size:1.25rem;font-weight:900;color:#fff;margin-bottom:16px;line-height:1.3}
+    .rp-btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 30px;background:#fff;color:var(--purple-dark);font-family:'Nunito',sans-serif;font-size:1rem;font-weight:900;border-radius:var(--r-lg);box-shadow:0 10px 30px rgba(0,0,0,.3);transition:all .2s;text-align:center}
+    .rp-btn:hover{transform:translateY(-2px);background:var(--purple-soft)}
+    .rp-btn.sm{min-height:44px;padding:0 20px;font-size:.88rem;background:var(--purple);color:#fff;box-shadow:none}
+    .rp-btn.sm:hover{background:var(--purple-dark)}
+    .rp-micro{display:flex;gap:6px 18px;justify-content:center;flex-wrap:wrap;margin-top:14px;font-size:.78rem;font-weight:700;color:rgba(255,255,255,.6)}
+    .rp-faq details{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);margin-bottom:8px}
+    .rp-faq summary{cursor:pointer;padding:14px 16px;font-weight:800;color:#fff;font-size:.92rem;list-style:none}
+    .rp-faq summary::after{content:'+';float:right;color:#C4B5FD;font-weight:900}
+    .rp-faq details[open] summary::after{content:'−'}
+    .rp-faq p{padding:0 16px 14px;margin:0!important;font-size:.9rem!important}
+    .rp-final{text-align:center;margin-top:34px!important}
+    .rp-final h3{font-family:'Nunito',sans-serif;font-size:1.4rem;font-weight:900;color:#fff;line-height:1.3;margin-bottom:8px}
+    .rp-retake{display:flex;justify-content:center;padding:18px}
+    .rp-sticky{position:fixed;left:0;right:0;bottom:0;z-index:250;display:flex;gap:14px;align-items:center;justify-content:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.97);border-top:1px solid var(--border);box-shadow:0 -6px 24px rgba(0,0,0,.1);transform:translateY(110%);transition:transform .3s}
+    .rp-sticky.on{transform:none}
+    .rp-sticky span{font-size:.88rem;font-weight:800;color:var(--text)}
+    @media(max-width:700px){.rp-layers,.rp-badges{grid-template-columns:1fr}.mf{grid-template-columns:1fr}}
+    @media(max-width:520px){.rp-sticky span{display:none}.rp-sticky .rp-btn{width:100%}.rp-dial svg{width:92px;height:92px}}
+
     /* SHARE SECTION */
     .share-box{background:var(--blue-soft);border:1px solid var(--blue-bdr);border-radius:var(--r-xl);padding:28px 32px;margin:32px auto;max-width:860px;text-align:center;}
     .share-heading{font-family:'Nunito',sans-serif;font-size:1.05rem;font-weight:900;color:var(--text);margin-bottom:6px;}
@@ -353,69 +511,122 @@
   </div>
 
   <div class="result-card" id="resultCard">
-    <div class="result-header">
-      <div class="rh-side ocd-side">
-        <div class="rh-label ocd-lbl">OCD indicators</div>
-        <div class="rh-bar-track"><div class="rh-bar-fill ocd-fill" id="ocdBar"></div></div>
-        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px;">
-          <div class="rh-score ocd-score" id="ocdScore">0%</div>
-          <div class="rh-score-label">OCD patterns</div>
+    <div class="rp-progress"><i id="rpBar"></i></div>
+    <article class="rp">
+      <header class="rp-hero">
+        <div class="rp-eyebrow">Your personal result</div>
+        <h1 id="rpHeadline"></h1>
+        <p class="rp-sub" id="rpSub"></p>
+        <div class="rp-dials">
+          <div class="rp-dial"><div id="dialO"></div><b>OCD indicators</b><span id="lvlO"></span></div>
+          <div class="rp-dial"><div id="dialA"></div><b>Anxiety indicators</b><span id="lvlA"></span></div>
         </div>
-      </div>
-      <div class="rh-side anx-side">
-        <div class="rh-label anx-lbl">Anxiety indicators</div>
-        <div class="rh-bar-track"><div class="rh-bar-fill anx-fill" id="anxBar"></div></div>
-        <div style="display:flex;align-items:baseline;gap:6px;margin-top:8px;">
-          <div class="rh-score anx-score" id="anxScore">0%</div>
-          <div class="rh-score-label">Anxiety patterns</div>
+      </header>
+
+      <nav class="rp-toc"><span>In this report</span>
+        <a href="#r1">Your result</a><a href="#r2">From the inside</a><a href="#r3">How it works</a><a href="#r5">Myths and facts</a><a href="#r7">What helps</a><a href="#r8" id="tocNext">Your next step</a>
+      </nav>
+
+      <section class="rp-sec" id="r1">
+        <div class="rp-k">Your result in plain language</div>
+        <h2 id="insightTitle"></h2>
+        <div id="insightText"></div>
+        <blockquote class="rp-quote" id="takeaway"></blockquote>
+      </section>
+
+      <section class="rp-sec" id="r2">
+        <div class="rp-k">From the inside</div>
+        <div class="rp-story"><div class="rp-sl" id="storyLabel"></div><p id="storyText"></p></div>
+        <h3 class="rp-h3">How the pattern shows up on three levels</h3>
+        <div class="rp-layers" id="layers"></div>
+      </section>
+
+      <section class="rp-sec" id="r3">
+        <div class="rp-k">How it works</div>
+        <h2 id="cycleTitle"></h2>
+        <div class="viz" id="cycleBox"></div>
+        <p id="patternText"></p>
+        <h3 class="rp-h3">Self-check: tick the signs you recognise</h3>
+        <ul class="rp-checks" id="signsList"></ul>
+        <div class="rp-count" id="signCount"></div>
+      </section>
+
+      <section class="rp-sec" id="r5">
+        <div class="rp-k">Myths and facts</div>
+        <h2>What most people get wrong</h2>
+        <div id="mythBox"></div>
+      </section>
+
+      <section class="rp-sec" id="r6">
+        <div class="rp-k">Looking ahead</div>
+        <h2 id="costTitle"></h2>
+        <p id="costText"></p>
+      </section>
+
+      <section class="rp-sec" id="r7">
+        <div class="rp-k">What helps</div>
+        <h2>What tends to help, and what tends to keep it going</h2>
+        <div class="two">
+          <div class="good"><h4>Tends to help</h4><ul id="helpsList"></ul></div>
+          <div class="bad"><h4>Tends to keep it going</h4><ul id="hurtsList"></ul></div>
         </div>
-      </div>
-    </div>
-
-    <div class="dominant-banner">
-      <div class="dom-tag">Dominant pattern</div>
-      <div class="dom-label" id="domLabel">—</div>
-      <div class="dom-badge" id="domBadge">—</div>
-    </div>
-
-    <div class="result-body" id="resultBody">
-      <div class="rb-card acc-purple">
-        <div class="rb-label">What this means for you</div>
-        <div class="rb-title" id="insightTitle"></div>
-        <div class="rb-text" id="insightText"></div>
-      </div>
-      <div class="rb-card acc-blue">
-        <div class="rb-label">What would help most right now</div>
-        <div class="rb-text" id="actionIntro"></div>
-        <ul class="rb-list" id="actionList"></ul>
-      </div>
-      <div class="rb-card">
-        <div class="rb-label">Your 3-step path forward</div>
-        <div class="rb-text" id="planIntro"></div>
-        <div class="steps-row" id="stepsRow"></div>
-      </div>
-      <div class="rb-card acc-purple">
-        <div class="rb-label">Why this pattern keeps going</div>
-        <div class="rb-text" id="patternText"></div>
-      </div>
-
-      <div class="therapy-card" id="therapyCard">
-        <div class="tc-tag">Recommended next step</div>
-        <h3 id="tcTitle"></h3>
-        <p id="tcText"></p>
-        <div class="tc-benefits" id="tcBenefits"></div>
-        <div class="tc-actions">
-          <a class="btn-tc" id="therapyLink" href="#">Speak with a therapist — 20% Off</a>
-          <button class="btn-ghost" id="retakeBtn">Retake test</button>
+        <div id="ladderBox">
+          <h3 class="rp-h3">Your options, from lightest to most structured</h3>
+          <div class="rp-ladder" id="ladder"></div>
         </div>
-        <div class="tc-note">Get 20% off your first month. No commitment required.</div>
-      </div>
+        <h3 class="rp-h3">Steps you can start this week</h3>
+        <p id="actionIntro"></p>
+        <ul class="chk" id="actionList" style="grid-template-columns:1fr"></ul>
+        <h3 class="rp-h3" id="planHead">Your path forward</h3>
+        <p id="planIntro"></p>
+        <div id="stepsRow" style="margin-top:12px"></div>
+      </section>
 
-      <div class="footer-retake" id="footerRetake">
-        <button class="btn-retake-lo" id="retakeBtnLow">← Take the test again</button>
-      </div>
-    </div>
-    <div class="r-disclaimer">This test is an informational self-assessment, not a medical diagnosis. OCD and anxiety disorders require professional evaluation for accurate diagnosis.</div>
+      <section class="rp-sol" id="r8">
+        <div class="rp-k light">Your next step</div>
+        <h2 id="solTitle"></h2>
+        <p class="lead" id="solLead"></p>
+        <h3 class="rp-h3 light" id="bridgeTitle"></h3>
+        <div id="bridgeText"></div>
+        <div class="rp-badges">
+          <div><b>CBT-based</b><span>The first-line psychological approach in major clinical guidelines.</span></div>
+          <div><b>Licensed therapists</b><span>Matched to what you are dealing with.</span></div>
+          <div><b>Private, from home</b><span>No waiting room, no travel.</span></div>
+        </div>
+        <h3 class="rp-h3 light" id="onlineTitle"></h3>
+        <div id="onlineText"></div>
+        <div class="pts" id="onlinePts"></div>
+        <h3 class="rp-h3 light">What starting looks like</h3>
+        <div class="tl">
+          <div class="tl-s"><div class="tl-n">1</div><strong>Sign up online</strong><span>Answer a few questions about what you are dealing with.</span></div>
+          <div class="tl-s"><div class="tl-n">2</div><strong>Get matched</strong><span>You are paired with a licensed therapist.</span></div>
+          <div class="tl-s"><div class="tl-n">3</div><strong>Map your pattern</strong><span>Early sessions put your loop on paper.</span></div>
+          <div class="tl-s"><div class="tl-n">4</div><strong>Practise and review</strong><span>Try new responses between sessions and adjust together.</span></div>
+        </div>
+        <div class="rp-cta">
+          <div class="rp-cta-t" id="ctaTitle"></div>
+          <a class="rp-btn js-therapy" data-pos="mid" id="therapyLink" href="#" rel="sponsored noopener">Speak with a therapist — 20% Off</a>
+          <div class="rp-micro"><span>✓ 20% off your first month</span><span>✓ No commitment required</span><span>✓ Private and online</span></div>
+        </div>
+        <h3 class="rp-h3 light">Questions people ask before starting</h3>
+        <div class="rp-faq">
+          <details><summary>Do I need a diagnosis before starting therapy?</summary><p>No. You can start with “I want to feel better”. Assessing what is going on is part of what a therapist does in the first sessions.</p></details>
+          <details><summary>Does online therapy actually work?</summary><p>Research on internet-delivered CBT has found it can help many people with anxiety and OCD symptoms, especially when it includes contact with a real therapist. It is not right for everyone, and it is not a substitute for emergency care.</p></details>
+          <details><summary>What if I am not ready to commit?</summary><p>Starting does not lock you in. The first month is discounted and no long-term commitment is required, so you can see how it feels before deciding.</p></details>
+          <details><summary>Will I have to talk about things I find embarrassing?</summary><p>You decide what to share and when. Therapists who work with anxiety and OCD hear intrusive thoughts and unusual habits every day, and a good one will not be shocked or judge you.</p></details>
+        </div>
+        <div class="rp-final" id="finalCta">
+          <h3>You have done the hard part: you looked at it honestly.</h3>
+          <p>The next step is a conversation with someone trained to help. It can start today, from your phone.</p>
+          <a class="rp-btn js-therapy" data-pos="final" id="therapyLink2" href="#" rel="sponsored noopener">Speak with a therapist — 20% Off</a>
+          <div class="rp-micro"><span>✓ No commitment required</span><span>✓ Private and online</span></div>
+        </div>
+      </section>
+
+      <div class="rp-retake"><button class="btn-retake-lo" id="retakeBtn">← Take the test again</button><button id="retakeBtnLow" hidden></button></div>
+    </article>
+    <div class="rp-sticky" id="stickyCta"><span>Ready for the next step?</span><a class="rp-btn sm js-therapy" data-pos="sticky" id="therapyLink3" href="#" rel="sponsored noopener">Speak with a therapist — 20% Off</a></div>
+    <div class="r-disclaimer">This test is an informational self-assessment, not a medical diagnosis. OCD and anxiety disorders require professional evaluation. If you are in crisis or thinking about harming yourself, contact your local emergency number right away (in the US, call or text 988).</div>
   </div>
 </div>
 
@@ -527,54 +738,173 @@ const OPTIONS = [
 
 const RESULTS = {
   ocd: {
-    domLabel: "OCD patterns are more dominant",
-    domBadgeClass: "ocd", domBadgeText: "OCD dominant",
-    insightTitle: "The pattern suggests OCD may be a stronger driver than general anxiety.",
-    insightText: "OCD creates a very specific cycle that feels different from general worry. An intrusive thought arrives — often shocking, unacceptable or disturbing — and the distress it creates triggers a compulsion or mental ritual designed to neutralise it. The relief is temporary. The cycle repeats. Over time the compulsions can expand, the intrusive thoughts become more frequent, and the world gradually shrinks around what feels safe. This is not a character flaw. It is a well-understood pattern that responds very well to the right kind of treatment.",
-    actionIntro: "OCD responds to very specific therapeutic approaches, not general anxiety management.",
-    actions: ["Reassurance seeking, checking and mental rituals provide short-term relief but reinforce the OCD cycle long-term. Reducing these behaviours, with professional guidance, is the most important step.", "Exposure and Response Prevention (ERP) is the gold standard treatment for OCD. It involves gradually facing obsessional triggers without performing compulsions. It is uncomfortable but highly effective.", "Finding a therapist who specifically understands OCD rather than anxiety in general makes a significant difference. OCD treatment requires a different approach to CBT."],
-    planIntro: "OCD recovery follows a specific path that differs from general anxiety treatment.",
-    plan: [{ title: "Recognise the cycle", text: "Identify the intrusive thought, the anxiety it creates and the compulsion you use to reduce it. Naming the cycle is the first step to breaking it." }, { title: "Resist the compulsion", text: "With professional guidance, gradually delay and then eliminate compulsive responses. This is the mechanism by which ERP works." }, { title: "Work with a specialist", text: "A therapist who specialises in OCD and ERP can guide you through this process safely and effectively." }],
-    patternText: "OCD maintains itself because compulsions work. They reduce distress in the short term. But each compulsion teaches the brain that the obsessional thought was a genuine threat, which increases the likelihood of the thought returning with more intensity. The only way to break this cycle is to change the response to the intrusive thought, not to better manage it.",
-    therapy: { title: "OCD responds very well to the right specialist support.", text: "A therapist who specialises in OCD and ERP can help you understand the cycle, reduce compulsive responses and reclaim the freedom that OCD has been restricting. Most people with OCD see significant improvement with the right treatment approach.", benefits: [{ title: "Break the OCD cycle", text: "Understand the obsession-compulsion loop and how to interrupt it effectively." }, { title: "ERP guidance", text: "Work through gradual exposure with a professional who knows how to make it manageable." }, { title: "Reclaim your life", text: "Reduce the time, energy and freedom that OCD has been consuming." }] }
+    domLabel: "OCD patterns are more dominant", domBadgeClass: "ocd", domBadgeText: "OCD dominant",
+    insightTitle: "Your answers point to an obsession-and-compulsion pattern, not just everyday worry.",
+    insight: [
+      "When the obsession and compulsion items score higher than the general worry items, it often means the main struggle isn't what happens in your life but what happens in your mind: a thought arrives that feels disturbing or wrong, and your mind insists it must be dealt with right now.",
+      "The content of an intrusive thought says nothing about your character. These thoughts attach to whatever you care about most (your health, your loved ones, your morals, your safety), which is exactly why they hurt so much. The thought itself is not the problem. The effort to neutralise it is what keeps it alive.",
+      "This test cannot diagnose OCD, but a result like this is a good reason to talk to someone who works with it every day."
+    ],
+    signs: ["Spending a lot of time checking, cleaning, ordering or repeating until it feels right", "Asking others the same question for reassurance, or searching symptoms online again and again", "Mental reviewing: replaying events, counting, praying or cancelling a thought with another one", "Avoiding people, places or objects connected to a feared thought", "Feeling relief that fades within minutes, followed by doubt again"],
+    cycleTitle: "The OCD loop",
+    cycle: [["Intrusive thought", "Unwanted image, doubt or urge"], ["Spike of distress", "'What if it means something?'"], ["Compulsion or ritual", "Checking, reassurance, rituals"], ["Brief relief", "Relief fades, doubt returns"]],
+    actionIntro: "OCD responds to specific approaches, not to general stress management.",
+    actions: ["Reassurance seeking, checking and mental rituals bring short-term relief but strengthen the cycle. Reducing them, with professional guidance, is the single most important step.", "Exposure and Response Prevention (ERP) is the first-line psychological treatment for OCD. You gradually face triggers without performing the compulsion. It is uncomfortable, but it is paced and it works for many people.", "Try not to argue with the thought or push it away. Arguing and suppressing are both forms of engagement, and they usually make the thought louder.", "Write down, for one week, what triggers a ritual and how long it takes. Bringing this to a therapist saves weeks of guesswork."],
+    planIntro: "OCD recovery follows a path that differs from general anxiety treatment.",
+    plan: [{ title: "Recognise the cycle", text: "Name the intrusive thought, the distress it creates and the compulsion you use to reduce it. Seeing the loop is the first step to leaving it." }, { title: "Resist the compulsion", text: "With guidance, gradually delay and then drop the ritual. This is the mechanism through which ERP works." }, { title: "Work with a professional", text: "A therapist keeps the pace manageable and stops you from drifting into new rituals without noticing." }],
+    patternText: "OCD maintains itself because compulsions work, in the short term. Each ritual lowers distress for a few minutes, and the brain learns that the thought was a real threat and the ritual was what saved you. Next time the thought returns faster and stronger. Over months, rituals tend to expand and take more time. The way out is not better rituals or better reassurance. It is learning, through practice, that the thought can be present and nothing terrible follows.",
+    bridgeTitle: "Why trying to beat this alone usually stalls",
+    bridge: ["Many people try to beat OCD with willpower: pushing thoughts away, promising themselves to stop checking. Suppression tends to make intrusive thoughts louder, and the doubt is very convincing from the inside, so it is hard to be your own therapist.", "That is why therapy is the recommended next step. ERP is a structured form of CBT in which a professional sets the pace, so the work is challenging but manageable. You do not need to be struggling badly to begin. The earlier the cycle is interrupted, the less room it has to grow."],
+    therapy: { title: "OCD is highly treatable, and guided support is the fastest route.", text: "A therapist can help you map your loop, plan gradual exposure and keep you from sliding back into rituals.", benefits: [{ title: "Break the OCD cycle", text: "Understand your loop and learn to respond differently." }, { title: "A plan built around you", text: "Your triggers and rituals, not a generic programme." }, { title: "Private and online", text: "No waiting room. Start from home, at your own pace." }] }
   },
   anxiety: {
-    domLabel: "General anxiety patterns are more dominant",
-    domBadgeClass: "anxiety", domBadgeText: "Anxiety dominant",
-    insightTitle: "General anxiety rather than OCD appears to be the stronger pattern.",
-    insightText: "Your responses suggest the dominant pattern is anxiety driven by worry about real-world situations rather than intrusive thoughts triggering compulsive responses. General anxiety keeps the nervous system in a sustained state of alert, scanning for threats and preparing for worst-case outcomes. This is exhausting but well understood and very treatable.",
-    actionIntro: "General anxiety responds well to approaches that address the worry cycle directly.",
-    actions: ["Identify your most common worry patterns. Generalised anxiety tends to jump from topic to topic. Naming where the worry tends to land gives you something concrete to work with.", "Avoidance reinforces anxiety. Gradual, consistent movement toward the situations that trigger worry reduces anxiety over time.", "Consider speaking with a therapist who understands anxiety. The worry cycle is well understood and responds well to structured intervention."],
-    planIntro: "Reducing anxiety starts with the cycle, not just the symptoms.",
-    plan: [{ title: "Map the worry", text: "What does your anxiety most often worry about? Relationships, work, health, the future? Mapping the territory gives you a clearer place to start." }, { title: "Reduce avoidance", text: "Each avoided situation confirms to the brain that the threat was real. Moving toward triggers builds evidence that they are not dangerous." }, { title: "Get support", text: "Anxiety is one of the most successfully treated conditions in therapy. A professional can show you exactly where the cycle breaks." }],
-    patternText: "Anxiety persists because the behaviours it drives, worrying in advance, avoiding, staying hypervigilant, feel protective. They rarely are. Each worry session and each avoided situation confirms to the brain that the world is dangerous and that vigilance is necessary. Changing the response to anxiety, not just managing it, is the mechanism of recovery.",
-    therapy: { title: "You do not have to stay in the anxiety cycle.", text: "A therapist can help you understand exactly where the pattern is being maintained and how to break it. Most people see meaningful progress within the first few weeks of working with the right support.", benefits: [{ title: "Break the worry cycle", text: "Understand why anxiety keeps coming back and how to interrupt it at the source." }, { title: "Reduce avoidance", text: "Build confidence to move toward situations instead of organising your life around avoiding them." }, { title: "Lower the baseline", text: "Build habits that reduce the chronic activation level that keeps anxiety running." }] }
+    domLabel: "General anxiety patterns are more dominant", domBadgeClass: "anxiety", domBadgeText: "Anxiety dominant",
+    insightTitle: "Your answers show persistent, wide-ranging worry rather than an OCD-style ritual cycle.",
+    insight: [
+      "This kind of anxiety keeps your nervous system on standby. The mind scans for what could go wrong, the body stays tense, and rest never feels fully safe. It is exhausting, but it is also one of the best understood and most treatable patterns in mental health.",
+      "It often shows up as trouble sleeping, difficulty concentrating, restlessness, irritability or a constant low hum of dread. Because it can last for years, many people assume it is simply their personality. It is not. It is a learned pattern, and learned patterns can change.",
+      "A self-test cannot say whether you meet the criteria for an anxiety disorder, but the pattern you describe is exactly what professionals are trained to assess and treat."
+    ],
+    signs: ["Worry that jumps from topic to topic: work, health, money, relationships", "Muscle tension, headaches, stomach discomfort or feeling wired but tired", "Over-preparing, over-planning or postponing to avoid feeling uncertain", "Difficulty falling asleep because the mind will not switch off", "Replaying conversations and decisions long after they are over"],
+    cycleTitle: "The worry loop",
+    cycle: [["Trigger or worry", "A real or imagined 'what if'"], ["Worst-case spiral", "Body tenses, mind scans"], ["Avoid or over-prepare", "Postponing, over-planning"], ["Short-lived calm", "Confirms it was 'dangerous'"]],
+    actionIntro: "General anxiety responds well to approaches that target the worry cycle itself.",
+    actions: ["Notice where your worry usually lands. Naming the recurring themes (health, work, relationships, the future) gives you something concrete to work with.", "Avoidance feeds anxiety. Small, consistent steps toward what you have been avoiding reduce it over time, far more than waiting to feel ready.", "Give worry a time slot. A fixed 15-minute window each day, with a notepad, reduces how much it spreads through the rest of your day.", "Protect your sleep and limit stimulants. They do not cause anxiety, but they lower the threshold at which it takes over."],
+    planIntro: "Reducing anxiety starts with the cycle, not only the symptoms.",
+    plan: [{ title: "Map the worry", text: "Write down what you worry about most, and which of those worries are about things you can actually act on." }, { title: "Reduce avoidance", text: "Each avoided situation tells the brain the threat was real. Approach triggers in small steps to build counter-evidence." }, { title: "Get support", text: "A therapist helps you spot the habits you cannot see from the inside and gives you structured tools to change them." }],
+    patternText: "Anxiety persists because the behaviours it drives feel protective: worrying in advance, avoiding, staying on guard, over-preparing. Each one gives brief relief and quietly confirms that the world is dangerous and vigilance is necessary. So the alarm stays set to high. Recovery is not about never feeling anxious. It is about changing the response to anxiety, so the alarm gradually recalibrates.",
+    bridgeTitle: "Why self-help alone often stops short",
+    bridge: ["Breathing exercises, relaxation and lifestyle changes can take the edge off, and they are worth using. But they mostly manage symptoms in the moment. The worry loop is held in place by habits of thinking and avoiding that are very hard to spot while you are inside them.", "A therapist sees those habits from the outside and gives you structured tools to change them, such as those used in cognitive behavioural therapy (CBT). An hour a week built around this, with someone holding the thread, is often what turns understanding into lasting change."],
+    therapy: { title: "You do not have to stay in the anxiety cycle.", text: "CBT is one of the most studied approaches for anxiety, and a therapist can tailor it to the specific places where your worry is being maintained.", benefits: [{ title: "Break the worry cycle", text: "Learn why anxiety keeps returning and how to interrupt it." }, { title: "Practical tools", text: "Techniques you can use between sessions, in real life." }, { title: "Private and online", text: "Start from home, at a time that fits your week." }] }
   },
   both: {
-    domLabel: "Both OCD and anxiety patterns are present",
-    domBadgeClass: "both", domBadgeText: "Both present",
-    insightTitle: "Both OCD and general anxiety patterns appear to be significantly active.",
-    insightText: "OCD and anxiety frequently co-occur and can reinforce each other. Anxiety increases the frequency and intensity of intrusive thoughts. Intrusive thoughts increase overall anxiety levels. Together they can create a particularly exhausting experience where both general worry and obsessional thinking are present simultaneously. This is common and very treatable, but it does benefit from professional support that understands both patterns.",
+    domLabel: "Both OCD and anxiety patterns are present", domBadgeClass: "both", domBadgeText: "Both present",
+    insightTitle: "Both obsessive-compulsive and general anxiety patterns appear to be active.",
+    insight: [
+      "That is more common than most people realise: the two frequently appear together and feed each other. General tension lowers the threshold for intrusive thoughts, and intrusive thoughts add to the background anxiety.",
+      "From the inside, this can feel like a tangle where you cannot tell which part is real worry and which is noise. That confusion is itself a sign that an outside perspective would help. Sorting the two apart is a skill, not something you are failing at.",
+      "The encouraging part: strategies that work on the OCD loop usually reduce general anxiety too, so progress on one front tends to spill over to the other."
+    ],
+    signs: ["Constant background worry plus specific thoughts that feel stuck or sticky", "Rituals, checking or reassurance seeking that lower tension only briefly", "Difficulty telling whether a thought is a genuine concern or an obsession", "Exhaustion from carrying both the worry and the effort of managing it", "Avoidance that keeps growing: more situations, more rules"],
+    cycleTitle: "How the two loops feed each other",
+    cycle: [["Worry builds", "Tension lowers your threshold"], ["Intrusive thought lands", "Feels louder, more believable"], ["Ritual or avoidance", "Check, reassure, avoid"], ["Both loops reinforced", "Relief is short-lived"]],
     actionIntro: "When both are present, the OCD cycle usually needs to be the priority.",
-    actions: ["Start by addressing the OCD cycle. Compulsions and reassurance seeking maintain both OCD and general anxiety. Reducing these is typically the highest-leverage intervention.", "Work with a therapist who understands both OCD and anxiety disorders. The overlap requires someone familiar with both ERP for OCD and CBT for general anxiety.", "Be patient with the process. When both patterns are active, recovery takes longer but is fully achievable with the right support."],
-    planIntro: "Both patterns can be addressed, but in the right sequence.",
-    plan: [{ title: "Prioritise the OCD cycle", text: "Addressing compulsions reduces anxiety for both OCD and general anxiety patterns. This is the highest-leverage starting point." }, { title: "Get specialist support", text: "Someone who understands the overlap between OCD and anxiety will know how to sequence the treatment effectively." }, { title: "Build gradually", text: "Recovery with both patterns present takes consistent effort over time. Small consistent steps are more effective than intensive short-term approaches." }],
-    patternText: "When OCD and anxiety co-occur, they interact in ways that can feel impossible to untangle from the inside. The OCD cycle amplifies anxiety, and anxiety makes intrusive thoughts more frequent and distressing. A professional can help you see where each pattern begins and ends, and approach them in the right order.",
-    therapy: { title: "Both patterns are very treatable with the right specialist support.", text: "A therapist who understands the overlap between OCD and anxiety can help you address both patterns effectively without making one worse while treating the other.", benefits: [{ title: "Untangle the patterns", text: "Understand which experiences belong to OCD and which to general anxiety." }, { title: "Right treatment sequence", text: "Address the patterns in the order that reduces both most efficiently." }, { title: "Build lasting recovery", text: "Develop the understanding and skills to keep both patterns from returning." }] }
+    actions: ["Start with the compulsions and reassurance seeking. They maintain both patterns, so reducing them is typically the highest-leverage step.", "Look for professional help that covers both ERP for OCD and CBT for general anxiety. The overlap needs someone who can sequence the work.", "Be patient. When two patterns interact, progress can feel uneven, with good weeks and setbacks. That is normal and not a sign that treatment is failing.", "Keep a simple log of triggers, rituals and anxiety levels for a week. It makes a first session far more productive."],
+    planIntro: "Both patterns can be addressed, but the order matters.",
+    plan: [{ title: "Prioritise the OCD cycle", text: "Reducing compulsions lowers anxiety on both fronts. It is usually the best starting point." }, { title: "Get specialist support", text: "Someone familiar with the overlap knows how to sequence the work and what to leave for later." }, { title: "Build gradually", text: "Small, repeated steps beat big heroic efforts. Pace is what keeps the progress durable." }],
+    patternText: "When OCD and anxiety co-occur they interact in ways that are almost impossible to untangle alone. The OCD cycle amplifies anxiety, and anxiety makes intrusive thoughts more frequent and more convincing. Treating only the worry can leave the rituals running, and treating only the rituals can leave the tension that fuels them. That is why a plan that covers both, in the right order, matters.",
+    bridgeTitle: "Why guided support makes the biggest difference here",
+    bridge: ["When both patterns are active, doing it alone often means treating the wrong thing first: reassuring yourself about worries while an OCD cycle quietly grows, or attempting exposure without a plan. The order matters, and it is difficult to judge from inside.", "A professional can assess both patterns, decide what to tackle first and adjust the pace so it stays manageable. For this profile, structured guidance is the clearest step up from self-help."],
+    therapy: { title: "Both patterns are treatable, and you do not have to untangle them alone.", text: "A therapist can help you separate real worry from obsessional noise and build a plan that addresses both without making one worse while treating the other.", benefits: [{ title: "Untangle the patterns", text: "Learn which experiences belong to OCD and which to anxiety." }, { title: "Right order, right pace", text: "A plan that sequences the work so it stays manageable." }, { title: "Private and online", text: "Start from home, with no waiting list." }] }
   },
   low: {
-    domLabel: "Low indicators for both patterns",
-    domBadgeClass: "low", domBadgeText: "Low indicators",
-    insightTitle: "Neither OCD nor anxiety appears to be significantly dominant right now.",
-    insightText: "Your responses suggest neither OCD-specific patterns nor general anxiety are significantly present at this time. Some intrusive thoughts and occasional worry are completely normal experiences that do not indicate a disorder.",
-    actionIntro: "A few things worth knowing.",
-    actions: ["Intrusive thoughts are universal. Everyone has them. Having them does not mean you have OCD. OCD is defined by the distress they cause and the compulsive responses they trigger.", "Some worry and anticipatory anxiety is a normal part of life. The difference is when it becomes persistent, difficult to control and significantly affects daily functioning.", "If patterns change over time and worry or intrusive thoughts become more distressing or frequent, these tools are here when you need them."],
-    planIntro: "Staying aware is the main priority at this level.",
-    plan: [{ title: "Know the difference", text: "Intrusive thoughts are normal. Compulsive responses to them are the OCD marker. Worry about real situations is normal. Persistent uncontrollable worry is the anxiety marker." }, { title: "Notice changes", text: "If patterns shift and intrusive thoughts or worry become more distressing or time-consuming, pay attention early." }, { title: "Use the right tools", text: "If anxiety does become a concern, the full anxiety level test gives you a complete picture of severity across all patterns." }],
-    patternText: "Both OCD and anxiety exist on a spectrum. Subclinical levels of both are common and do not necessarily require treatment. The important markers are the level of distress, the impact on daily functioning and whether the patterns are escalating.",
-    therapy: null
+    domLabel: "Low indicators for both patterns", domBadgeClass: "low", domBadgeText: "Low indicators",
+    insightTitle: "Neither OCD nor general anxiety appears to be significantly active right now.",
+    insight: [
+      "Occasional worry, odd intrusive thoughts and the occasional need to double-check are part of normal life and do not point to a disorder. Your answers fit that picture.",
+      "A low score is a snapshot, not a guarantee. Stress, big life changes, poor sleep or loss can raise both patterns, often so gradually that you do not notice until they are established. Knowing your baseline now makes it easier to spot a change early.",
+      "It also means you can approach mental health from a position of strength rather than crisis, which is when skills are easiest to build."
+    ],
+    signs: ["Worries come, get dealt with or let go, and you move on", "Unwanted thoughts feel odd or irritating but do not demand a ritual", "You can tolerate uncertainty without needing to check or ask again", "Sleep and concentration are mostly intact, even under stress", "Avoidance, if any, is occasional and does not shrink your life"],
+    cycleTitle: "A healthy stress cycle, for comparison",
+    cycle: [["Stressor appears", "Deadline, worry, odd thought"], ["Brief unease", "Normal, short-lived alarm"], ["Solve it or let it pass", "No ritual or avoidance needed"], ["Calm returns", "The loop closes by itself"]],
+    actionIntro: "A few things worth knowing at this level.",
+    actions: ["Intrusive thoughts are universal. Having them does not mean you have OCD. It is the distress they cause and the compulsive responses they trigger that matter.", "Some worry is a normal part of life. It becomes a concern when it is persistent, hard to control and starts to affect daily functioning.", "If your patterns change over time, for instance after a stressful period, retake the test and notice the direction of the change.", "Sleep, movement and social contact are the best protection. They are cheap, and they work."],
+    planIntro: "Staying aware and building skills early is the main priority at this level.",
+    plan: [{ title: "Know the difference", text: "Intrusive thoughts are normal. Compulsive responses to them are the OCD marker. Persistent, uncontrollable worry is the anxiety marker." }, { title: "Notice changes early", text: "If thoughts or worry become more distressing or time-consuming, act early. Early is when change is easiest." }, { title: "Build skills now", text: "Learning how your own mind works while things are calm pays off when stress arrives." }],
+    patternText: "Both OCD and anxiety exist on a spectrum, and low-level versions are common and usually do not need treatment. The markers worth watching are the level of distress, the impact on daily functioning and whether things are escalating. Low scores today do not rule out a harder period later, which is why it helps to know the early signs.",
+    bridgeTitle: "Therapy is not only for when things are bad",
+    bridge: ["Many people use a few therapy sessions to build coping skills before stress piles up, to make sense of a difficult period, or simply to understand themselves better. You do not need a diagnosis or a crisis to benefit from it.", "And if you answered honestly but still feel something is off, such as tired, stretched or stuck, trust that feeling over a score. A short conversation with a therapist can tell you far more than any 18-question test."],
+    therapy: { title: "A strong baseline is the best time to build skills.", text: "Even when scores are low, a few sessions can give you practical tools for stress, sharpen your self-understanding and make it easier to spot early warning signs.", benefits: [{ title: "Build skills early", text: "Tools for stress, worry and sleep before they are needed." }, { title: "Know your patterns", text: "Understand how your own mind responds under pressure." }, { title: "Private and online", text: "Start from home, at a pace you choose." }] }
   }
 };
+
+const EXTRA = {
+  ocd: {
+    takeaway: "The thought is not the problem; the ritual that follows it is. That loop is exactly what specialised therapy targets.",
+    helps: ["Labelling the thought as an obsession (\"this is an OCD thought\") instead of debating what it means", "Delaying a ritual by a few minutes, then a little longer, with professional guidance", "Practising \"maybe, maybe not\" as an acceptable answer to uncertainty", "Gradual, planned exposure to triggers (ERP) at a pace you can sustain"],
+    hurts: ["Asking others, or searching online, for reassurance", "Checking, repeating or mentally reviewing \"just one more time\"", "Trying hard not to think the thought", "Avoiding every trigger, so the circle of safe situations keeps shrinking"],
+    onlineTitle: "Why online therapy suits OCD",
+    online: ["OCD happens in specific places: your kitchen, your commute, your phone. Online therapy lets exposure work be planned around the situations where your triggers actually occur, instead of being practised once a week in an office that has none of them.", "It also lowers a barrier many people with OCD face: shame about the content of intrusive thoughts. Starting from home, in writing or on video, makes the first disclosure easier, and it gives you access to a therapist whatever your location."],
+    points: [["Real-life practice", "Work on triggers where they happen."], ["Easier to open up", "Talk about thoughts you feel ashamed of."], ["No local specialist needed", "Access is not limited by where you live."]],
+    therapyText: "A therapist can help you map your loop, plan gradual exposure and keep you from sliding back into rituals. CBT-based online therapy is a practical, evidence-supported way to start this week."
+  },
+  anxiety: {
+    takeaway: "Anxiety is a learned alarm setting, and it can be recalibrated. The earlier you start, the less entrenched the habits become.",
+    helps: ["Scheduling worry into a fixed daily window instead of letting it run all day", "Facing avoided situations in small, repeated steps", "Testing predictions: what did I fear, and what actually happened?", "Steady sleep, movement and fewer stimulants to lower baseline arousal"],
+    hurts: ["Constant over-preparing and over-planning", "Avoiding situations that trigger worry", "Scanning for threats and reading every sensation as a warning", "Waiting to feel calm before acting"],
+    onlineTitle: "Why online therapy suits anxiety",
+    online: ["Anxiety often makes the act of getting to an appointment harder: the travel, the waiting room, the scheduling. Online therapy removes much of that friction, so the first step is smaller and the sessions are easier to keep going.", "Many online formats also include written exchange between sessions, which suits worry well. Putting thoughts into words helps you see them from a distance, and your therapist can respond to patterns as they happen instead of a week later."],
+    points: [["Lower barrier to start", "No commute, no waiting room."], ["Tools in daily life", "Practise where the anxiety actually shows up."], ["Written support", "Available in many formats between sessions."]],
+    therapyText: "CBT is one of the most studied approaches for anxiety, and a therapist can tailor it to the places where your worry is being maintained. Doing it online means you can start without waiting for a local appointment."
+  },
+  both: {
+    takeaway: "The two patterns feed each other, so addressing them together, in the right order, tends to work best.",
+    helps: ["Addressing compulsions and reassurance seeking first", "Separating \"a real problem to solve\" from \"obsessional doubt\" with a professional's help", "Building tolerance for uncertainty and for physical tension", "Keeping routines for sleep, activity and social contact steady"],
+    hurts: ["Treating every worry as an emergency that needs an answer", "Mixing reassurance with avoidance so both loops stay fed", "Starting exposure without a plan or support", "Reading a bad week as proof that nothing works"],
+    onlineTitle: "Why online therapy suits a combined pattern",
+    online: ["When two patterns interact, regular contact matters more than intensity. Online therapy makes a consistent weekly rhythm easier to maintain, which is what allows a therapist to see how the two patterns shift and to adjust the plan.", "Working from home also means you can practise on real triggers and review them in the next session while they are still fresh."],
+    points: [["Steady weekly rhythm", "Consistency is what makes progress last."], ["Real-trigger practice", "Review what happened while it is fresh."], ["Plan that adapts", "Adjusted as the patterns shift."]],
+    therapyText: "A therapist can help you separate real worry from obsessional noise and build a plan that addresses both. CBT-based online therapy makes a steady weekly rhythm easier to keep."
+  },
+  low: {
+    takeaway: "You are in a good position to build skills before they are needed, which is when they are easiest to learn.",
+    helps: ["Regular sleep, exercise and time with people you trust", "Noticing early when worry or intrusive thoughts take more time than usual", "Learning one or two CBT-style tools while stress is low", "Checking in with yourself after stressful periods"],
+    hurts: ["Letting small worries pile up unnoticed", "Dismissing a persistent feeling of being off because a score is low", "Using avoidance or reassurance as a habit under stress", "Letting poor sleep and isolation build up"],
+    onlineTitle: "Why online therapy is an easy place to start",
+    online: ["Online therapy is a low-effort way to try therapy without a major commitment: no travel, flexible times, and room to focus on skills such as managing stress, sleep and worry rather than on a problem.", "Because you start from a stable place, a few sessions can give you tools and a clearer picture of your own patterns, which makes later stress easier to handle."],
+    points: [["Easy to try", "Fits around work and life."], ["Skills-focused", "Built around prevention, not crisis."], ["Flexible pace", "You decide how far to take it."]],
+    therapyText: "Even when scores are low, a few sessions can give you practical tools for stress and help you spot early warning signs. Online therapy lets you start easily and decide how far to take it."
+  }
+};
+for (const k in EXTRA) Object.assign(RESULTS[k], EXTRA[k]);
+
+const RP = {
+  ocd: {
+    headline: "Your answers point to an obsession–compulsion pattern",
+    takeaway: "The thought is not the problem. The ritual that follows it is the part that keeps the cycle alive.",
+    storyLabel: "A familiar moment",
+    story: "You are halfway to work when a thought lands: did I lock the door? You know you did. You even remember the click. But the doubt does not care. You turn back, check, and feel relief for about a minute. Then a new question arrives: did I check properly? By the time you reach the office, the morning has already cost you an hour and a lot of energy, and you cannot explain it to anyone without feeling strange.",
+    layers: [["💭", "Thoughts", "Sticky doubts, vivid “what if” images, a need for certainty that never arrives."], ["🫀", "Body", "A surge of tension or dread that only drops after the ritual is done."], ["🏃", "Behaviour", "Checking, repeating, reassurance seeking, mental review, avoiding triggers."]],
+    myths: [["OCD is mostly about being neat and clean.", "Cleaning is only one form. Many people have no visible rituals at all: their compulsions are mental, such as reviewing, counting or silently seeking certainty."], ["A disturbing thought says something about who you are.", "Unwanted thoughts are almost universal. In OCD they stick because they clash with your values, not because they reflect them."], ["If I stop checking, something bad will happen.", "That belief is exactly what the cycle trains. The feared outcome almost never follows, but you can only learn that by not performing the ritual."]],
+    costTitle: "What tends to happen when the loop runs unchecked",
+    cost: "Without a change in how the thoughts are answered, OCD patterns tend to widen rather than fade. Rituals take more time, new triggers get added, and the circle of situations that feel safe gets smaller. Many people also lose years to shame and secrecy before talking to anyone. None of this is inevitable, but it is the usual direction of travel when the loop is left untouched, which is why understanding it early matters.",
+    method: "CBT with ERP",
+    solutionTitle: "You now know the loop. Here is how people actually break it."
+  },
+  anxiety: {
+    headline: "Your answers point to a persistent worry pattern",
+    takeaway: "Anxiety is a learned alarm setting, and learned settings can be recalibrated.",
+    storyLabel: "A familiar moment",
+    story: "It is 11 pm and you are exhausted, yet your mind is running through tomorrow: the meeting, the message you have not answered, the money, the headache that has lasted two days. None of it is urgent. All of it feels urgent. You tell yourself to relax and your body does the opposite. Eventually you fall asleep, and the whole cycle restarts when you wake up.",
+    layers: [["💭", "Thoughts", "Worst-case scenarios, replaying the past, a constant “what if”."], ["🫀", "Body", "Tension, restlessness, fatigue, poor sleep, a racing heart."], ["🏃", "Behaviour", "Over-preparing, avoiding, putting things off, looking for safety."]],
+    myths: [["Anxiety is just being a worrier. It is a personality trait.", "Persistent anxiety is a pattern of thinking and behaviour, and patterns can change, even if you have felt this way for years."], ["I need to feel calm before I can face things.", "It usually works the other way round. Confidence tends to follow action, not come before it."], ["Avoiding what scares me is the safest option.", "Avoidance brings short-term relief and long-term growth of the fear. Each avoided situation tends to make the next one harder."]],
+    costTitle: "What tends to happen when the pattern runs unchecked",
+    cost: "Anxiety that is handled only by avoiding and over-preparing tends to spread. More situations start to feel risky, sleep and concentration suffer, and the baseline level of tension creeps up. Over time many people also develop low mood or burnout from the constant effort of staying on guard. None of this is inevitable, but it is the usual direction when the habits that feel protective stay in place.",
+    method: "CBT",
+    solutionTitle: "You now know the pattern. Here is how it actually changes."
+  },
+  both: {
+    headline: "Your answers show both obsessive and anxious patterns",
+    takeaway: "The two patterns feed each other, which is why untangling them tends to bring relief on both fronts.",
+    storyLabel: "A familiar moment",
+    story: "A thought about something terrible happening to someone you love flashes through your mind. You push it away, then check your phone to make sure everyone is fine. Meanwhile the usual background worry about work and money has been humming all day, and it makes the thought feel even louder. By evening you are drained and cannot say which of the two wore you out more.",
+    layers: [["💭", "Thoughts", "Background worry plus sticky, intrusive doubts."], ["🫀", "Body", "Constant tension with sharp spikes when a thought lands."], ["🏃", "Behaviour", "Rituals and avoidance layered over everyday over-planning."]],
+    myths: [["If I have OCD, I cannot also have general anxiety.", "The two co-occur often and can reinforce each other."], ["If one is under control, the other will disappear.", "They interact, but each has its own mechanism. It helps to know which one is driving a given moment."], ["Reassuring a worried person always helps.", "Reassurance feels kind, but it tends to feed OCD loops. The better help is support that tolerates uncertainty."]],
+    costTitle: "What tends to happen when both loops run unchecked",
+    cost: "When both patterns run together they tend to amplify each other: more tension makes intrusive thoughts louder, and more rituals leave less energy to cope with everyday stress. Exhaustion, low mood and withdrawal are common over time. None of this is inevitable, but it is the usual direction when neither loop is addressed.",
+    method: "CBT with ERP",
+    solutionTitle: "You now know how the two patterns interact. Here is how to untangle them."
+  },
+  low: {
+    headline: "Your answers show low levels of both patterns",
+    storyLabel: "What a healthy cycle looks like",
+    story: "A deadline looms, and for an hour you feel uneasy. You make a list, tackle the first item, and the unease fades. That small cycle of alarm, response and calm is what a healthy stress response looks like. It is a sign that your alarm system works, and that it also switches off.",
+    layers: [["💭", "Thoughts", "Passing worries that resolve."], ["🫀", "Body", "Short-lived tension that settles."], ["🏃", "Behaviour", "Flexible responses, no rituals needed."]],
+    myths: [["Intrusive thoughts mean something is wrong with me.", "Nearly everyone has them. They become a problem only when distress and rituals build up around them."], ["Anxiety is always a disorder.", "Anxiety is a normal alarm system. It becomes a concern when it is persistent, hard to control or limits your life."], ["A low score means I never need to think about it again.", "Scores are snapshots, and stress can change them. Knowing the early signs is the useful part."]]
+  }
+};
+for (const k in RP) Object.assign(RESULTS[k], RP[k]);
 
 let idx = 0;
 let answers = new Array(questions.length).fill(null);
@@ -611,6 +941,7 @@ function renderQuestion() {
   }).join('');
   wrap.querySelectorAll('.ans-btn').forEach(btn => {
     btn.addEventListener('click', () => {
+      if (!window._qs) { window._qs = 1; track('quiz_start'); }
       answers[idx] = Number(btn.dataset.value);
       renderQuestion();
       setTimeout(() => {
@@ -643,47 +974,83 @@ function getProfile(oPct, aPct) {
 function renderList(id, items) {
   $(id).innerHTML = items.map(t => `<li><span class="li-dot"></span><span>${t}</span></li>`).join('');
 }
+function renderIc(id, items, sym) { $(id).innerHTML = items.map(t => `<li><span class="ic">${sym}</span><span>${t}</span></li>`).join(''); }
+function paras(arr) { return arr.map(p => `<p>${p}</p>`).join(''); }
+function track(name, params) { try { gtag('event', name, params || {}); } catch (e) {} }
+function lvl(p) { return p < 25 ? 'Low' : p < 50 ? 'Mild' : p < 75 ? 'Moderate' : 'High'; }
 
+function dialSVG(v, col) {
+  const c = 2 * Math.PI * 52;
+  return `<svg viewBox="0 0 140 140" role="img" aria-label="${v}%"><circle cx="70" cy="70" r="52" fill="none" stroke="#E5EAF2" stroke-width="12"/><circle class="dial-arc" cx="70" cy="70" r="52" fill="none" stroke="${col}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c}" data-off="${c * (1 - v / 100)}" transform="rotate(-90 70 70)"/><text x="70" y="79" text-anchor="middle" font-size="28" font-weight="900" fill="${col}" font-family="Nunito,sans-serif">${v}%</text></svg>`;
+}
+
+function cycleSVG(c, col) {
+  const pos = [[10, 16], [380, 16], [380, 150], [10, 150]];
+  const nodes = c.map((n, i) => { const [x, y] = pos[i]; return `<rect x="${x}" y="${y}" width="210" height="64" rx="12" fill="#fff" stroke="${col}" stroke-width="2"/>
+    <text x="${x + 105}" y="${y + 27}" text-anchor="middle" font-size="13" font-weight="800" fill="#0D1B2A">${i + 1}. ${n[0]}</text>
+    <text x="${x + 105}" y="${y + 46}" text-anchor="middle" font-size="11" fill="#5C6F85">${n[1]}</text>`; }).join('');
+  const ar = [[222, 48, 376, 48], [485, 84, 485, 146], [378, 182, 224, 182], [115, 148, 115, 84]]
+    .map(l => `<line x1="${l[0]}" y1="${l[1]}" x2="${l[2]}" y2="${l[3]}" stroke="${col}" stroke-width="2.5" marker-end="url(#ah)"/>`).join('');
+  return `<svg viewBox="0 0 600 230" role="img" aria-label="Cycle diagram" style="width:100%;height:auto;margin-bottom:12px"><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="${col}"/></marker></defs>${ar}${nodes}<text x="300" y="120" text-anchor="middle" font-size="13" font-weight="800" fill="${col}">↻ repeats</text></svg>`;
+}
+
+const LADDER = m => [
+  ['Lifestyle and awareness', 'Sleep, movement, less caffeine, and learning to notice your own loop. Helpful for everyone, but rarely enough on its own once a pattern is established.'],
+  ['Self-help', 'Books, workbooks and apps. Good for learning the concepts, though many people find it hard to stay consistent and to judge their own progress.'],
+  ['Guided therapy (' + m + ')', 'A structured, personalised programme with a trained professional who sets the pace. It is the first-line psychological treatment in major clinical guidelines.'],
+  ['Medication', 'Prescribed by a doctor, sometimes alongside therapy for more severe or persistent cases. Worth discussing with a GP or psychiatrist.']
+];
+
+let currentProfile = '';
 function showResult() {
   const { oPct, aPct } = calcScores();
   const profile = getProfile(oPct, aPct);
+  currentProfile = profile;
   const d = RESULTS[profile];
+  const tx = profile !== 'low';
 
-  setTimeout(() => {
-    $('ocdBar').style.width = oPct + '%';
-    $('anxBar').style.width = aPct + '%';
-  }, 80);
-  $('ocdScore').textContent = oPct + '%';
-  $('anxScore').textContent = aPct + '%';
-  $('domLabel').textContent = d.domLabel;
-  $('domBadge').textContent = d.domBadgeText;
-  $('domBadge').className = `dom-badge ${d.domBadgeClass}`;
+  $('rpHeadline').textContent = d.headline;
+  $('rpSub').textContent = tx ? 'A plain-language explanation of what your answers mean, how the pattern works and what tends to help. About 6 minutes to read.' : 'A short explanation of what your answers mean and what to keep an eye on. About 4 minutes to read.';
+  $('dialO').innerHTML = dialSVG(oPct, '#7C3AED'); $('lvlO').textContent = lvl(oPct);
+  $('dialA').innerHTML = dialSVG(aPct, '#0064FA'); $('lvlA').textContent = lvl(aPct);
+  setTimeout(() => document.querySelectorAll('.dial-arc').forEach(a => a.style.strokeDashoffset = a.dataset.off), 120);
 
   $('insightTitle').textContent = d.insightTitle;
-  $('insightText').textContent = d.insightText;
-  $('actionIntro').textContent = d.actionIntro;
-  $('planIntro').textContent = d.planIntro;
+  $('insightText').innerHTML = paras(tx ? d.insight.slice(0, 2) : d.insight);
+  if (d.takeaway) { $('takeaway').textContent = d.takeaway; $('takeaway').style.display = ''; } else $('takeaway').style.display = 'none';
+  $('storyLabel').textContent = d.storyLabel;
+  $('storyText').textContent = d.story;
+  $('layers').innerHTML = d.layers.map(l => `<div><div class="e">${l[0]}</div><b>${l[1]}</b><span>${l[2]}</span></div>`).join('');
+  $('cycleTitle').textContent = d.cycleTitle;
+  $('cycleBox').innerHTML = cycleSVG(d.cycle, profile === 'anxiety' ? '#0064FA' : '#7C3AED');
   $('patternText').textContent = d.patternText;
-  renderList('actionList', d.actions);
 
-  $('stepsRow').innerHTML = d.plan.map((p, i) => `
-    <div class="step">
-      <div class="step-n">${i + 1}</div>
-      <strong style="display:block;font-size:0.86rem;margin-bottom:4px;font-weight:800;">${p.title}</strong>
-      <p style="font-size:0.79rem;color:var(--muted);line-height:1.5;">${p.text}</p>
-    </div>`).join('');
+  $('signsList').innerHTML = d.signs.map((t, i) => `<li><label><input type="checkbox" data-i="${i}"><span>${t}</span></label></li>`).join('');
+  $('signCount').textContent = 'Tick the ones that sound familiar.';
+  $('mythBox').innerHTML = d.myths.map(m => `<div class="mf"><div class="m"><b>Myth</b>${m[0]}</div><div class="f"><b>Fact</b>${m[1]}</div></div>`).join('');
 
-  if (!d.therapy) {
-    $('therapyCard').classList.add('hidden');
-    $('footerRetake').style.display = 'flex';
-  } else {
-    $('therapyCard').classList.remove('hidden');
-    $('footerRetake').style.display = 'none';
-    $('tcTitle').textContent = d.therapy.title;
-    $('tcText').textContent = d.therapy.text;
-    $('therapyLink').href = buildTherapyUrl();
-    $('tcBenefits').innerHTML = d.therapy.benefits.map(b =>
-      `<div class="tc-ben"><strong>${b.title}</strong><span>${b.text}</span></div>`).join('');
+  if (tx) { $('costTitle').textContent = d.costTitle; $('costText').textContent = d.cost; }
+  renderIc('helpsList', d.helps, '✓');
+  renderIc('hurtsList', d.hurts, '✕');
+  $('ladder').innerHTML = tx ? LADDER(d.method).map((r, i) => `<div class="rung${i === 2 ? ' best' : ''}"><div class="n">${i + 1}</div><div><strong>${r[0]}${i === 2 ? '<em>Best studied</em>' : ''}</strong><span>${r[1]}</span></div></div>`).join('') : '';
+  $('actionIntro').textContent = d.actionIntro;
+  renderIc('actionList', d.actions, '→');
+  $('planIntro').textContent = d.planIntro;
+  $('stepsRow').innerHTML = d.plan.map((p, i) => `<div class="vt"><div class="vt-n">${i + 1}</div><div><strong>${p.title}</strong><p>${p.text}</p></div></div>`).join('');
+
+  ['r6', 'r8', 'ladderBox', 'stickyCta'].forEach(id => { $(id).style.display = tx ? '' : 'none'; });
+  $('tocNext').style.display = tx ? '' : 'none';
+  if (tx) {
+    $('solTitle').textContent = d.solutionTitle;
+    $('solLead').textContent = d.insight[2];
+    $('bridgeTitle').textContent = d.bridgeTitle;
+    $('bridgeText').innerHTML = paras(d.bridge);
+    $('onlineTitle').textContent = d.onlineTitle;
+    $('onlineText').innerHTML = paras(d.online);
+    $('onlinePts').innerHTML = d.points.map(p => `<div class="pt"><strong>${p[0]}</strong><span>${p[1]}</span></div>`).join('');
+    $('ctaTitle').textContent = d.therapy.title;
+    const url = buildTherapyUrl();
+    ['therapyLink', 'therapyLink2', 'therapyLink3'].forEach(id => { $(id).href = url; });
   }
 
   $('progressFill').style.width = '100%';
@@ -692,14 +1059,38 @@ function showResult() {
   $('quizCard').style.display = 'none';
   $('resultCard').style.display = 'block';
   $('resultCard').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  track('quiz_complete', { profile: profile, ocd_score: oPct, anxiety_score: aPct });
 }
+
+document.addEventListener('change', e => {
+  if (!e.target.matches('.rp-checks input')) return;
+  e.target.closest('label').classList.toggle('on', e.target.checked);
+  const all = document.querySelectorAll('.rp-checks input'), n = document.querySelectorAll('.rp-checks input:checked').length;
+  $('signCount').textContent = n ? `You recognise ${n} of ${all.length} signs.` : 'Tick the ones that sound familiar.';
+});
+
+function onScroll() {
+  const rc = $('resultCard');
+  if (rc.style.display !== 'block') return;
+  const r = rc.getBoundingClientRect(), total = r.height - window.innerHeight;
+  $('rpBar').style.width = Math.min(100, Math.max(0, (-r.top / Math.max(total, 1)) * 100)) + '%';
+  if (currentProfile === 'low') return;
+  const s = $('r8').getBoundingClientRect(), f = $('finalCta').getBoundingClientRect(), m = document.querySelector('.rp-cta').getBoundingClientRect();
+  const visible = b => b.top < window.innerHeight && b.bottom > 0;
+  $('stickyCta').classList.toggle('on', s.top < window.innerHeight * 0.4 && !visible(f) && !visible(m));
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+
+document.addEventListener('click', e => {
+  const a = e.target.closest('.js-therapy');
+  if (a) track('therapy_cta_click', { profile: currentProfile, position: a.dataset.pos });
+});
 
 function resetQuiz() {
   answers = new Array(questions.length).fill(null);
   idx = 0;
   $('resultCard').style.display = 'none';
   $('quizCard').style.display = 'block';
-  $('footerRetake').style.display = 'none';
   renderQuestion();
   updateProgress();
   document.getElementById('quiz').scrollIntoView({ behavior: 'smooth', block: 'start' });
