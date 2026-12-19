@@ -461,7 +461,7 @@ function affUrl(){return 'https://go.online-therapy.com/aff_c?offer_id=2&aff_id=
 function showResult(){
   const score=getScore();
   const level=getLevel(score);
-  if(typeof gtag!=='undefined') gtag('event','quiz_complete',{event_category:'anxiety_procrastination_quiz',event_label:level,value:score});
+  window.__qzData={level:level,score:score};
 
   const gaugePos={low:'12%',mod:'50%',high:'85%'};
   const markerColor={low:'#22C55E',mod:'#F59E0B',high:'#EF4444'};
@@ -646,5 +646,7 @@ document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.
   });
 })();
 </script>
+<script>window.__qz={render:'renderQ',result:['showResult'],idx:function(){return idx;},total:function(){return Q.length;}};</script>
+<script src="/ga-events.js" defer></script>
 </body>
 </html>

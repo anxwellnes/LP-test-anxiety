@@ -654,7 +654,7 @@ function showResult(){
   const rData=RESULTS[level.key];
 
   document.getElementById('quizShell').style.display='none';
-  if(typeof gtag!=='undefined')gtag('event','quiz_complete',{event_category:'anxiety_overthinking_quiz',event_label:level.key,value:score});
+  window.__qzData={level:level.key,score:score};
 
   const mechSection=rData.mech?`
     <div class="lp-card">
@@ -789,5 +789,7 @@ function retakeQuiz(){
   document.getElementById('qCard').scrollIntoView({behavior:'smooth',block:'center'});
 }
 </script>
+<script>window.__qz={render:'renderQuestion',result:['showResult'],idx:function(){return current;},total:function(){return QUESTIONS.length;}};</script>
+<script src="/ga-events.js" defer></script>
 </body>
 </html>

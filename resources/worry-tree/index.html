@@ -589,7 +589,7 @@
   document.getElementById('dlBtn').onclick=function(){
     var card=document.getElementById('card');
     if(typeof html2canvas==='undefined'){window.print();return;}
-    html2canvas(card,{scale:2,backgroundColor:'#ffffff'}).then(function(c){var a=document.createElement('a');a.download='my-worry-tree.png';a.href=c.toDataURL('image/png');a.click();});
+    html2canvas(card,{scale:2,backgroundColor:'#ffffff'}).then(function(c){var a=document.createElement('a');a.download='my-worry-tree.png';a.href=c.toDataURL('image/png');a.click();try{gtag('event','card_download',{card_name:'worry_tree',transport_type:'beacon'});}catch(e){}});
   };
   document.getElementById('copyBtn').onclick=function(){
     var t='My worry tree\n\n'+(state.worry?('Worry: '+state.worry+'\n'):'')+document.getElementById('rcTitle').textContent+'\n'+document.getElementById('baLbl').textContent+': '+document.getElementById('baVal').textContent+'\n\nvia myanxietytest.com';
@@ -629,5 +629,6 @@
   });
 })();
 </script>
+<script src="/ga-events.js" defer></script>
 </body>
 </html>

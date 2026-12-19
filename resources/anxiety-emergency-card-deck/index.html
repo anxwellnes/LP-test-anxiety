@@ -1251,6 +1251,7 @@
     link.download = 'anxiety-card-' + slug + '.png';
     link.href = canvas.toDataURL('image/png');
     link.click();
+    try { gtag('event', 'card_download', { card_name: 'emergency_card_deck', card_item: slug, transport_type: 'beacon' }); } catch (e) {}
   }
 
   function wrapText(ctx, text, x, y, maxWidth, lineH) {
@@ -1308,5 +1309,6 @@
 </script>
 
 <script>(function(){var s=new URLSearchParams(window.location.search).get("source");if(!s)return;document.querySelectorAll('a[href*="go.online-therapy.com"]').forEach(function(a){a.href=a.href.replace(/([?&]source=)[^&]*/,"$1"+encodeURIComponent(s));});})();</script>
+<script src="/ga-events.js" defer></script>
 </body>
 </html>

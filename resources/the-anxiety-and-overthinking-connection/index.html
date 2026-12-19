@@ -614,5 +614,6 @@ function shareWhatsApp(){window.open('https://wa.me/?text='+encodeURIComponent(S
 function copyLink(){navigator.clipboard.writeText(SHARE_URL).then(()=>{const b=document.getElementById('copyBtn');b.textContent='Copied!';setTimeout(()=>b.textContent='Copy link',2000);});}
 </script>
 <script>(function(){var s=new URLSearchParams(window.location.search).get("source");if(!s)return;document.querySelectorAll('a[href*="go.online-therapy.com"]').forEach(function(a){a.href=a.href.replace(/([?&]source=)[^&]*/,"$1"+encodeURIComponent(s));});})();</script>
+<script src="/ga-events.js" defer></script>
 </body>
 </html>

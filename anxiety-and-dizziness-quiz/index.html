@@ -751,7 +751,7 @@ function showResult(){
   const rData=RESULTS[level.key];
 
   document.getElementById('quizShell').style.display='none';
-  if(typeof gtag!=='undefined') gtag('event','quiz_complete',{event_category:'anxiety_dizziness_quiz',event_label:level.key,value:score});
+  window.__qzData={level:level.key,score:score};
 
   const medWarn=rData.showMed?`<div class="rs-warn"><p><strong>Important:</strong> If you have not yet had dizziness medically evaluated, especially if it is new or severe, please see a doctor first. This test identifies the anxiety component, it does not replace medical assessment.</p></div>`:'';
 
@@ -876,5 +876,7 @@ function retakeQuiz(){
   document.getElementById('qCard').scrollIntoView({behavior:'smooth',block:'center'});
 }
 </script>
+<script>window.__qz={render:'renderQuestion',result:['showResult'],idx:function(){return current;},total:function(){return QUESTIONS.length;}};</script>
+<script src="/ga-events.js" defer></script>
 </body>
 </html>
